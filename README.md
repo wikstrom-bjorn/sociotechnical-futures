@@ -1,4 +1,4 @@
-# Strategic Foresight & Innovation Researcher
+# Sociotechnical Futures
 
 Main portfolio: applied foresight on AI, society, institutions, and human agency, built with
 [mechanism-based foresight](https://github.com/wikstrom-bjorn/mechanism-based-foresight) — the
@@ -23,8 +23,9 @@ research gets turned into scenarios, briefings, and design implications.
   consumption, institutions, and human agency. Full mechanism-based case: signals → drivers →
   mechanisms → scenarios → implications → opportunities.
 
-*(More cases planned — see [Future of Friction](https://www.bjornwikstrom.com), translating "The Age
-of No Resistance" from sociological theory into strategic foresight.)*
+*Agentic Society 2030 is a published draft scenario exercise, not a forecast or a record of what has happened. Start with the case’s signals, uncertainties and sources before using its implications.*
+
+For current writing on AI review and organisational judgement, see [bjornwikstrom.com](https://bjornwikstrom.com/).
 
 ## Method
 
@@ -35,4 +36,4 @@ scenario, implication, intervention.
 ## Background
 
 Author background and full publication record: [base76-research](https://github.com/wikstrom-bjorn/base76-research) ·
-[bjornwikstrom.com](https://www.bjornwikstrom.com)
+[bjornwikstrom.com](https://bjornwikstrom.com/)
